@@ -1,0 +1,8 @@
+{
+  "name": "yandex-music-pwa-clone",
+  "version": "1.0.0",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cheerio": "^1.0.0"
+  }
+}
