@@ -1,0 +1,87 @@
+        <h1>Коллекция</h1>
+        <label class="upload-btn">
+          + Загрузить MP3
+          <input type="file" id="file-upload" accept="audio/*" multiple hidden />
+        </label>
+      </header>
+
+      <div class="collection-tabs">
+        <button class="sub-tab active" data-sub="likes">Мне нравится (<span id="likes-count">0</span>)</button>
+        <button class="sub-tab" data-sub="offline">На устройстве (<span id="offline-count">0</span>)</button>
+      </div>
+
+      <div id="likes-list" class="track-list"></div>
+      <div id="offline-list" class="track-list hidden"></div>
+    </section>
+
+    <div id="mini-player" class="mini-player hidden">
+      <div class="mini-progress" id="mini-progress"></div>
+      <div class="mini-content" id="open-full-player">
+        <img id="mini-cover" src="" alt="" />
+        <div class="mini-info">
+          <div id="mini-title" class="track-name">Название</div>
+          <div id="mini-artist" class="track-artist">Исполнитель</div>
+        </div>
+      </div>
+      <div class="mini-controls">
+        <button id="mini-like" class="icon-btn">♡</button>
+        <button id="mini-play" class="icon-btn play-btn">▶</button>
+      </div>
+    </div>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-target="tab-wave">
+        <span class="nav-icon">✦</span>
+        <span>Моя волна</span>
+      </button>
+      <button class="nav-item" data-target="tab-search">
+        <span class="nav-icon">⌕</span>
+        <span>Поиск</span>
+      </button>
+      <button class="nav-item" data-target="tab-collection">
+        <span class="nav-icon">♥</span>
+        <span>Коллекция</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="full-player" class="full-player">
+    <div class="full-header">
+      <button id="close-full-player" class="icon-btn">⌄</button>
+      <span>Сейчас играет</span>
+      <button id="sleep-timer-btn" class="icon-btn" title="Таймер сна">☾</button>
+    </div>
+
+    <div class="full-cover-wrap">
+      <img id="full-cover" src="" alt="" />
+    </div>
+
+    <div class="full-meta">
+      <div>
+        <h2 id="full-title">Название трека</h2>
+        <p id="full-artist">Исполнитель</p>
+      </div>
+      <button id="full-like" class="icon-btn big-heart">♡</button>
+    </div>
+
+    <div class="progress-wrap">
+      <input type="range" id="seek-bar" value="0" min="0" max="100" />
+      <div class="time-row">
+        <span id="current-time">0:00</span>
+        <span id="total-time">0:00</span>
+      </div>
+    </div>
+
+    <div class="full-controls">
+      <button id="btn-shuffle" class="icon-btn">⇄</button>
+      <button id="btn-prev" class="icon-btn">⏮</button>
+      <button id="btn-play-pause" class="main-play">▶</button>
+      <button id="btn-next" class="icon-btn">⏭</button>
+      <button id="btn-repeat" class="icon-btn">↻</button>
+    </div>
+  </div>
+
+  <audio id="audio-engine" preload="metadata"></audio>
+  <script src="/app.js"></script>
+</body>
+</html>
